@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Normal input validation successful,Normal input validation successful,PASS,T01 normal input validation output
+T02,Missing or empty input,Empty dataset detected,Empty dataset detected,PASS,T02 empty input validation output
+T03,Constraint violation,Negative CPM values detected,Negative CPM detected,PASS,T03 negative CPM validation output
